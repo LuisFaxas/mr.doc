@@ -1,0 +1,57 @@
+{
+  "engine": {
+    "updateInterval": 1000,
+    "enableRealtime": true,
+    "logLevel": "info",
+    "modules": [
+      "hardware",
+      "software",
+      "performance",
+      "security",
+      "gaming",
+      "development",
+      "video",
+      "ai"
+    ]
+  },
+  "ui": {
+    "theme": "auto",
+    "language": "en",
+    "notifications": true,
+    "overlay": {
+      "enabled": false,
+      "position": "top-right",
+      "opacity": 0.8
+    }
+  },
+  "performance": {
+    "profiles": {
+      "gaming": true,
+      "productivity": true,
+      "creative": true,
+      "ai": true
+    },
+    "autoSwitch": true,
+    "batteryOptimization": true
+  },
+  "legion": {
+    "fanControl": true,
+    "rgbSync": true,
+    "performanceMode": "balanced",
+    "hybridMode": "auto"
+  },
+  "monitoring": {
+    "cpu": true,
+    "gpu": true,
+    "memory": true,
+    "storage": true,
+    "network": true,
+    "battery": true
+  },
+  "advanced": {
+    "telemetry": false,
+    "errorReporting": true,
+    "beta": false,
+    "developerMode": false
+  }
+}

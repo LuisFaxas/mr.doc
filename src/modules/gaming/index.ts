@@ -1,0 +1,1 @@
+export { GamingModule } from './GamingModule';

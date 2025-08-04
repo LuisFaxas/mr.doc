@@ -1,0 +1,1 @@
+export { HardwareModule } from './HardwareModule';
